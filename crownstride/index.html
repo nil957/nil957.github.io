@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#102f2d">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'sha256-yqNhpfi3tQAKzdH6vMRfqUUqq0l+CW92kCBDaYx5xss='; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Pick a horse and race five computer riders, chase your best time or enter the three-stage tour on iPhone and iPad.">
+<title>Game support | Crown Stride</title>
+<link rel="icon" type="image/png" href="icon.png">
+<style>
+:root{color-scheme:light;--ink:#102f2d;--leaf:#006155;--hint:#415c57;--line:#d7dfd6;--gold:#ffda8e;--paper:#f8f6ef;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+*{box-sizing:border-box}
+body{margin:0}
+main{max-width:74rem;padding:.65rem clamp(1rem,4vw,3rem) 2rem;margin:auto}
+article{display:none}
+article:target,article#en{display:block}
+article:target~article#en{display:none}
+html.ready article[hidden]{display:none!important}
+html.ready article:not([hidden]){display:block!important}
+a{color:var(--leaf);text-underline-offset:.22em;font-weight:600}
+a:focus-visible{outline:3px solid #dd8517;outline-offset:3px}
+nav,footer,.logo,.langs,.brand{display:flex;align-items:center;flex-wrap:wrap}
+nav,footer{justify-content:space-between;gap:.9rem;padding:1rem 0 1.3rem}
+.logo{gap:.7rem;color:var(--ink);text-decoration:none;letter-spacing:.055em;font:700 1.08rem Georgia,serif}
+.logo img{border-radius:24%;box-shadow:0 2px 6px #19322722}
+.langs{gap:.05rem .22rem}
+.langs a{padding:.62rem .6rem;font-size:.82rem;text-decoration:none;color:var(--hint);border-radius:2rem}
+.langs a:hover{background:#e7eadd;color:var(--leaf)}
+.langs [aria-current]{color:#fff;background:var(--ink)}
+header,aside{border-radius:1.1rem;overflow:hidden}
+header{color:#fffaf0;padding:clamp(1.6rem,5vw,4.8rem) clamp(1.25rem,4.3vw,3.8rem);background:linear-gradient(94deg,#032521fd 0%,#052925e8 28%,#06292590 52%,#06292504 78%),url("cover.jpg") center 31% / cover;background-color:#092825}
+.brand{gap:.6rem;color:var(--gold);font:bold .87rem Georgia,serif;letter-spacing:.13em}
+.brand:before{content:"";width:2.5rem;height:1px;background:currentColor}
+h1,h2,p{margin:0}
+h1{font:700 clamp(2.5rem,5vw,4.2rem)/1.04 Georgia,"Times New Roman",serif;letter-spacing:-.028em;margin:1.05rem 0;max-width:62%;overflow-wrap:anywhere;hyphens:auto;text-wrap:balance;text-shadow:0 2px 18px #061d1b57}
+:lang(ru) h1{font-size:clamp(1.7rem,3.8vw,3.2rem)}
+:lang(zh) h1{font-family:"Songti SC","Songti TC",serif;letter-spacing:.075em;line-height:1.22}
+p{line-height:1.7;font-size:1.01rem;overflow-wrap:anywhere;color:var(--hint)}
+header p{max-width:min(54%,31rem);color:#f5f7ed;text-shadow:0 1px 6px #031614}
+section{padding:1.85rem 0 2.2rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.7rem 3rem}
+.topic{border-top:1px solid var(--line);padding-top:1.4rem}
+h2{font-size:1.27rem;line-height:1.3;margin-bottom:.7rem;letter-spacing:-.012em;text-wrap:balance}
+.topic h2{display:flex;align-items:baseline;gap:.75rem}
+.n{font:italic bold 1.05rem Georgia,serif;color:#916120}
+aside{padding:1.65rem clamp(1.2rem,3vw,2.5rem);display:flex;align-items:center;justify-content:space-between;gap:1.6rem;background:var(--ink);color:#fffaf0}
+aside p{color:#d9e8e3;max-width:39rem;font-size:.97rem}
+.mail{display:inline-block;color:var(--ink);padding:.95rem 1.3rem;background:var(--gold);border-radius:.65rem;font-size:.95rem;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.mail:hover{background:#ffebbe}
+footer{color:var(--hint);font-size:.88rem;margin-top:.65rem;gap:1rem}
+@media(max-width:55rem){
+  nav{gap:.42rem}
+  .langs{width:100%}
+  header{background-position:39% top}
+  section{gap:1.6rem}
+  aside{flex-direction:column;align-items:flex-start;gap:1.1rem}
+}
+@media(max-width:43rem){
+  main{padding-top:.2rem}
+  nav{padding-bottom:.8rem}
+  .langs a{padding:.52rem .44rem}
+  header{background:linear-gradient(0deg,#072927 0%,#072927 52%,#07292700 93%),url("cover.jpg") center top / 100% auto no-repeat,#072927;padding-top:32%}
+  h1,header p{max-width:none}
+  h1{font-size:clamp(1.9rem,8vw,3.1rem)}
+  :lang(ru) h1{font-size:clamp(1.25rem,6.3vw,2.6rem)}
+  .brand{text-shadow:0 1px 4px #03120c}
+  section{display:block;padding:0 0 1.8rem}
+  .topic{margin-top:1.55rem}
+  .topic:first-child{border:0;padding-top:0}
+  footer{align-items:flex-start;flex-direction:column-reverse}
+  .mail{font-size:.88rem;max-width:100%;padding:.9rem .8rem}
+}
+</style>
+</head>
+<body>
+<main>
+<article lang="zh-Hans" id="zh-Hans">
+<nav><a class="logo" href="index.html#zh-Hans"><img src="icon.png" alt="" width="44" height="44">驭风</a>
+<div role="group" aria-label="语言" class="langs"><a lang="zh-Hans" hreflang="zh-Hans" href="#zh-Hans" aria-current="true">简体中文</a><a lang="zh-Hant" hreflang="zh-Hant" href="#zh-Hant">繁體中文</a><a lang="fr" hreflang="fr" href="#fr">Français</a><a lang="de" hreflang="de" href="#de">Deutsch</a><a lang="es" hreflang="es" href="#es">Español</a><a lang="it" hreflang="it" href="#it">Italiano</a><a lang="ru" hreflang="ru" href="#ru">Русский</a><a lang="en" hreflang="en" href="#en">English</a></div></nav>
+<header><div class="brand">CROWN STRIDE</div><h1>游戏支持</h1><p>在 iPhone 或 iPad 上选一匹赛马，和五名电脑骑手同场竞技、挑战自己的最快纪录，或参加三站巡回赛。</p></header>
+<section><div class="topic"><h2><span class="n" aria-hidden="true">01</span>起步与冲刺</h2><p>倒数结束后，赛马会自动起跑。左侧光圈变金时，点一次「催策」。按住右侧「冲刺」加速，松手恢复体力。体力耗尽后，需恢复到 28% 才能再次冲刺。</p></div>
+<div class="topic"><h2><span class="n" aria-hidden="true">02</span>管理马厩</h2><p>比赛获得的金币可以用来训练赛马。在「我的马厩」中选马并设为出战。珍藏区的三匹赛马可单独购买，另有包含三款骑服的「华彩套装」，仅改变外观。</p></div>
+<div class="topic"><h2><span class="n" aria-hidden="true">03</span>恢复购买</h2><p>付费马匹与骑服套装均为一次购买的非消耗型商品。联网后，使用购买时的 Apple 账户登录 App Store，进入「我的马厩」并点「恢复购买」，随后选择已解锁的马匹或骑服。若购买正在等待批准，请先等 Apple 确认。</p></div>
+<div class="topic"><h2><span class="n" aria-hidden="true">04</span>保存进度</h2><p>游戏进度与最佳成绩保存在当前设备上。恢复购买仅恢复付费内容，不会恢复金币、训练进度或赛绩。删除 App 可能导致本机存档丢失。</p></div></section>
+<aside><div><h2>联系游戏支持</h2><p>请说明设备型号、iOS 或 iPadOS 版本、游戏版本和遇到的问题。请勿发送密码、支付资料等敏感信息。</p></div>
+<a class="mail" href="mailto:support_tidyshot@yeah.net?subject=Crown%20Stride%20%C2%B7%20%E6%B8%B8%E6%88%8F%E6%94%AF%E6%8C%81">support_tidyshot@yeah.net</a></aside>
+<footer><span>更新于 2026 年 12 月 29 日</span><a href="privacy.html#zh-Hans">隐私政策 <span aria-hidden="true">↗</span></a></footer>
+</article>
+<article lang="zh-Hant" id="zh-Hant">
+<nav><a class="logo" href="index.html#zh-Hant"><img src="icon.png" alt="" width="44" height="44">馭風</a>
+<div role="group" aria-label="語言" class="langs"><a lang="zh-Hans" hreflang="zh-Hans" href="#zh-Hans">简体中文</a><a lang="zh-Hant" hreflang="zh-Hant" href="#zh-Hant" aria-current="true">繁體中文</a><a lang="fr" hreflang="fr" href="#fr">Français</a><a lang="de" hreflang="de" href="#de">Deutsch</a><a lang="es" hreflang="es" href="#es">Español</a><a lang="it" hreflang="it" href="#it">Italiano</a><a lang="ru" hreflang="ru" href="#ru">Русский</a><a lang="en" hreflang="en" href="#en">English</a></div></nav>
+<header><div class="brand">CROWN STRIDE</div><h1>遊戲支援</h1><p>在 iPhone 或 iPad 上挑選賽馬，與五名電腦騎手同場競速、挑戰自己的最佳紀錄，或參加三站巡迴賽。</p></header>
+<section><div class="topic"><h2><span class="n" aria-hidden="true">01</span>起跑與衝刺</h2><p>倒數結束後，賽馬會自動起跑。左側光圈變金色時，點一下「催策」。按住右側「衝刺」加速，放開恢復體力。體力耗盡後，需恢復到 28% 才能再次衝刺。</p></div>
+<div class="topic"><h2><span class="n" aria-hidden="true">02</span>管理馬廄</h2><p>比賽獲得的金幣可以用來訓練賽馬。在「我的馬廄」選馬並設為出戰。珍藏區的三匹賽馬可分別購買，另有包含三款騎服的「華彩套裝」，僅改變外觀。</p></div>
+<div class="topic"><h2><span class="n" aria-hidden="true">03</span>回復購買</h2><p>付費馬匹和騎服套裝皆為一次購買的非消耗型項目。連上網路後，以購買時的 Apple 帳號登入 App Store，進入「我的馬廄」並點選「回復購買」，接著選用已解鎖的馬匹或騎服。若購買正在等候核准，請先等待 Apple 確認。</p></div>
+<div class="topic"><h2><span class="n" aria-hidden="true">04</span>儲存進度</h2><p>遊戲進度和最佳成績儲存在目前的裝置上。回復購買只會回復付費內容，無法回復金幣、訓練進度或賽績。刪除 App 可能導致本機存檔遺失。</p></div></section>
+<aside><div><h2>聯絡遊戲支援</h2><p>請說明裝置機型、iOS 或 iPadOS 版本、遊戲版本和遇到的問題。請勿傳送密碼、付款資料等敏感資訊。</p></div>
+<a class="mail" href="mailto:support_tidyshot@yeah.net?subject=Crown%20Stride%20%C2%B7%20%E9%81%8A%E6%88%B2%E6%94%AF%E6%8F%B4">support_tidyshot@yeah.net</a></aside>
+<footer><span>更新於 2026 年 12 月 29 日</span><a href="privacy.html#zh-Hant">隱私權政策 <span aria-hidden="true">↗</span></a></footer>
+</article>
+<article lang="fr" id="fr">
+<nav><a class="logo" href="index.html#fr"><img src="icon.png" alt="" width="44" height="44">Crown Stride</a>
+<div role="group" aria-label="Langue" class="langs"><a lang="zh-Hans" hreflang="zh-Hans" href="#zh-Hans">简体中文</a><a lang="zh-Hant" hreflang="zh-Hant" href="#zh-Hant">繁體中文</a><a lang="fr" hreflang="fr" href="#fr" aria-current="true">Français</a><a lang="de" hreflang="de" href="#de">Deutsch</a><a lang="es" hreflang="es" href="#es">Español</a><a lang="it" hreflang="it" href="#it">Italiano</a><a lang="ru" hreflang="ru" href="#ru">Русский</a><a lang="en" hreflang="en" href="#en">English</a></div></nav>
+<header><div class="brand">CROWN STRIDE</div><h1>Aide du jeu</h1><p>Sur iPhone ou iPad, affrontez cinq cavaliers virtuels, battez votre record ou disputez les trois étapes du circuit.</p></header>
+<section><div class="topic"><h2><span class="n" aria-hidden="true">01</span>Départ et sprint</h2><p>Le cheval part automatiquement. Touchez « Rythme » à gauche quand le cercle devient doré. Maintenez « Sprint » à droite pour accélérer et relâchez pour récupérer. Après épuisement, attendez que l’endurance remonte à 28 %.</p></div>
+<div class="topic"><h2><span class="n" aria-hidden="true">02</span>Votre écurie</h2><p>Entraînez vos chevaux avec les pièces gagnées en course. Choisissez votre monture dans « Écurie ». Trois chevaux de collection sont vendus séparément. Le lot « Parures » contient trois casaques purement esthétiques.</p></div>
+<div class="topic"><h2><span class="n" aria-hidden="true">03</span>Restaurer les achats</h2><p>Les chevaux payants et le lot de casaques sont des achats uniques non consommables. Connectez-vous à Internet et à l’App Store avec le compte Apple utilisé pour l’achat. Dans « Écurie », touchez « Restaurer les achats », puis sélectionnez l’article débloqué. Si une approbation est en attente, patientez jusqu’à la confirmation d’Apple.</p></div>
+<div class="topic"><h2><span class="n" aria-hidden="true">04</span>Sauvegarde</h2><p>La progression et les records restent sur cet appareil. Restaurer les achats ne rétablit ni les pièces, ni l’entraînement, ni les résultats. Supprimer l’app peut effacer la sauvegarde.</p></div></section>
+<aside><div><h2>Contacter l’assistance</h2><p>Indiquez le modèle de l’appareil, les versions du jeu et d’iOS ou d’iPadOS, ainsi que le problème rencontré. N’envoyez ni mot de passe ni données de paiement.</p></div>
+<a class="mail" href="mailto:support_tidyshot@yeah.net?subject=Crown%20Stride%20%C2%B7%20Aide%20du%20jeu">support_tidyshot@yeah.net</a></aside>
+<footer><span>Mis à jour le 29 décembre 2026</span><a href="privacy.html#fr">Politique de confidentialité <span aria-hidden="true">↗</span></a></footer>
+</article>
+<article lang="de" id="de">
+<nav><a class="logo" href="index.html#de"><img src="icon.png" alt="" width="44" height="44">Crown Stride</a>
+<div role="group" aria-label="Sprache" class="langs"><a lang="zh-Hans" hreflang="zh-Hans" href="#zh-Hans">简体中文</a><a lang="zh-Hant" hreflang="zh-Hant" href="#zh-Hant">繁體中文</a><a lang="fr" hreflang="fr" href="#fr">Français</a><a lang="de" hreflang="de" href="#de" aria-current="true">Deutsch</a><a lang="es" hreflang="es" href="#es">Español</a><a lang="it" hreflang="it" href="#it">Italiano</a><a lang="ru" hreflang="ru" href="#ru">Русский</a><a lang="en" hreflang="en" href="#en">English</a></div></nav>
+<header><div class="brand">CROWN STRIDE</div><h1>Hilfe zum Spiel</h1><p>Wähle auf dem iPhone oder iPad dein Pferd. Tritt gegen fünf virtuelle Reiter an, schlage deine Bestzeit oder reite alle drei Etappen des Turniers.</p></header>
+<section><div class="topic"><h2><span class="n" aria-hidden="true">01</span>Start und Sprint</h2><p>Dein Pferd läuft von selbst los. Tippe links auf „Takt“, wenn der Ring golden wird. Halte rechts „Sprint“ zum Beschleunigen und lass zum Erholen los. Ist die Ausdauer erschöpft, warte, bis sie wieder bei 28 % liegt.</p></div>
+<div class="topic"><h2><span class="n" aria-hidden="true">02</span>Dein Stall</h2><p>Trainiere mit den Münzen aus deinen Rennen und wähle im „Stall“ dein Pferd aus. Drei Sammlerpferde sind einzeln erhältlich. Das „Prachtset“ enthält drei Trikots, die nur das Aussehen verändern.</p></div>
+<div class="topic"><h2><span class="n" aria-hidden="true">03</span>Käufe wiederherstellen</h2><p>Die kostenpflichtigen Pferde und das Trikotset sind einmalige, nicht verbrauchbare Käufe. Stelle eine Internetverbindung her und melde dich im App Store mit dem Apple Account an, den du beim Kauf verwendet hast. Tippe im „Stall“ auf „Käufe wiederherstellen“ und wähle den Artikel aus. Steht die Genehmigung noch aus, warte auf die Bestätigung von Apple.</p></div>
+<div class="topic"><h2><span class="n" aria-hidden="true">04</span>Spielstand</h2><p>Fortschritt und Bestzeiten werden auf diesem Gerät gespeichert. Durch die Kaufwiederherstellung erhältst du keine Münzen, Trainingsstände oder Ergebnisse zurück. Wenn du die App löschst, kann dein Spielstand verloren gehen.</p></div></section>
+<aside><div><h2>Support kontaktieren</h2><p>Nenne dein Gerätemodell, die Spielversion, die iOS- oder iPadOS-Version und beschreibe das Problem. Sende keine Passwörter, Zahlungsdaten oder andere vertrauliche Angaben.</p></div>
+<a class="mail" href="mailto:support_tidyshot@yeah.net?subject=Crown%20Stride%20%C2%B7%20Hilfe%20zum%20Spiel">support_tidyshot@yeah.net</a></aside>
+<footer><span>Stand 29. Dezember 2026</span><a href="privacy.html#de">Datenschutz <span aria-hidden="true">↗</span></a></footer>
+</article>
+<article lang="es" id="es">
+<nav><a class="logo" href="index.html#es"><img src="icon.png" alt="" width="44" height="44">Crown Stride</a>
+<div role="group" aria-label="Idioma" class="langs"><a lang="zh-Hans" hreflang="zh-Hans" href="#zh-Hans">简体中文</a><a lang="zh-Hant" hreflang="zh-Hant" href="#zh-Hant">繁體中文</a><a lang="fr" hreflang="fr" href="#fr">Français</a><a lang="de" hreflang="de" href="#de">Deutsch</a><a lang="es" hreflang="es" href="#es" aria-current="true">Español</a><a lang="it" hreflang="it" href="#it">Italiano</a><a lang="ru" hreflang="ru" href="#ru">Русский</a><a lang="en" hreflang="en" href="#en">English</a></div></nav>
+<header><div class="brand">CROWN STRIDE</div><h1>Ayuda del juego</h1><p>Elige tu caballo en el iPhone o iPad. Compite contra cinco jinetes virtuales, supera tu récord o disputa las tres etapas del circuito.</p></header>
+<section><div class="topic"><h2><span class="n" aria-hidden="true">01</span>Salida y esprint</h2><p>El caballo sale automáticamente. Toca «Ritmo» a la izquierda cuando el aro se vuelva dorado. Mantén «Esprint» a la derecha para acelerar y suelta para recuperar energía. Si se agota, espera a que vuelva al 28 %.</p></div>
+<div class="topic"><h2><span class="n" aria-hidden="true">02</span>Tu establo</h2><p>Entrena con las monedas que ganes en las carreras. En «Establo», elige tu caballo. Hay tres caballos de colección de venta individual y un conjunto «Gala» con tres chaquetillas que solo cambian la apariencia.</p></div>
+<div class="topic"><h2><span class="n" aria-hidden="true">03</span>Restaurar compras</h2><p>Los caballos de pago y el conjunto son compras únicas no consumibles. Conéctate a internet e inicia sesión en el App Store con la cuenta de Apple usada para la compra. En «Establo», toca «Restaurar compras» y elige el artículo desbloqueado. Si está pendiente de aprobación, espera la confirmación de Apple.</p></div>
+<div class="topic"><h2><span class="n" aria-hidden="true">04</span>Progreso guardado</h2><p>El progreso y los récords se guardan en este dispositivo. Restaurar las compras no recupera monedas, entrenamientos ni resultados. Si eliminas la app, podrías perder la partida.</p></div></section>
+<aside><div><h2>Contactar con el equipo de soporte</h2><p>Indica el modelo de tu dispositivo, la versión del juego y de iOS o iPadOS, y qué problema has encontrado. No incluyas contraseñas, datos de pago ni información sensible.</p></div>
+<a class="mail" href="mailto:support_tidyshot@yeah.net?subject=Crown%20Stride%20%C2%B7%20Ayuda%20del%20juego">support_tidyshot@yeah.net</a></aside>
+<footer><span>Actualizado el 29 de diciembre de 2026</span><a href="privacy.html#es">Política de privacidad <span aria-hidden="true">↗</span></a></footer>
+</article>
+<article lang="it" id="it">
+<nav><a class="logo" href="index.html#it"><img src="icon.png" alt="" width="44" height="44">Crown Stride</a>
+<div role="group" aria-label="Lingua" class="langs"><a lang="zh-Hans" hreflang="zh-Hans" href="#zh-Hans">简体中文</a><a lang="zh-Hant" hreflang="zh-Hant" href="#zh-Hant">繁體中文</a><a lang="fr" hreflang="fr" href="#fr">Français</a><a lang="de" hreflang="de" href="#de">Deutsch</a><a lang="es" hreflang="es" href="#es">Español</a><a lang="it" hreflang="it" href="#it" aria-current="true">Italiano</a><a lang="ru" hreflang="ru" href="#ru">Русский</a><a lang="en" hreflang="en" href="#en">English</a></div></nav>
+<header><div class="brand">CROWN STRIDE</div><h1>Assistenza per il gioco</h1><p>Su iPhone e iPad scegli il cavallo e sfida cinque fantini virtuali, batti il tuo record o affronta le tre tappe del circuito.</p></header>
+<section><div class="topic"><h2><span class="n" aria-hidden="true">01</span>Partenza e scatto</h2><p>Il cavallo parte automaticamente. Tocca «Ritmo» a sinistra quando il cerchio diventa dorato. Tieni premuto «Scatto» a destra per accelerare e rilascia per recuperare. Se esaurisci le forze, attendi che tornino al 28%.</p></div>
+<div class="topic"><h2><span class="n" aria-hidden="true">02</span>La tua scuderia</h2><p>Allena i cavalli con le monete vinte in gara. Scegli il tuo cavallo in «Scuderia». Puoi acquistare singolarmente tre cavalli da collezione. Il set «Gran gala» include tre giubbe che cambiano solo l’aspetto.</p></div>
+<div class="topic"><h2><span class="n" aria-hidden="true">03</span>Ripristina acquisti</h2><p>I cavalli a pagamento e il set di giubbe sono acquisti singoli non consumabili. Collegati a internet e accedi all’App Store con l’Apple Account usato per l’acquisto. Vai in «Scuderia», tocca «Ripristina acquisti» e scegli l’articolo sbloccato. Se l’acquisto è in attesa di approvazione, aspetta la conferma di Apple.</p></div>
+<div class="topic"><h2><span class="n" aria-hidden="true">04</span>Salvataggio</h2><p>I progressi e i record sono salvati su questo dispositivo. Il ripristino degli acquisti non recupera monete, allenamenti o risultati. Se elimini l’app, potresti perdere il salvataggio.</p></div></section>
+<aside><div><h2>Contatta l’assistenza</h2><p>Indica il modello del dispositivo, la versione del gioco e di iOS o iPadOS e descrivi il problema. Non inviare password, dati di pagamento o altre informazioni sensibili.</p></div>
+<a class="mail" href="mailto:support_tidyshot@yeah.net?subject=Crown%20Stride%20%C2%B7%20Assistenza%20per%20il%20gioco">support_tidyshot@yeah.net</a></aside>
+<footer><span>Aggiornato il 29 dicembre 2026</span><a href="privacy.html#it">Informativa sulla privacy <span aria-hidden="true">↗</span></a></footer>
+</article>
+<article lang="ru" id="ru">
+<nav><a class="logo" href="index.html#ru"><img src="icon.png" alt="" width="44" height="44">Crown Stride</a>
+<div role="group" aria-label="Язык" class="langs"><a lang="zh-Hans" hreflang="zh-Hans" href="#zh-Hans">简体中文</a><a lang="zh-Hant" hreflang="zh-Hant" href="#zh-Hant">繁體中文</a><a lang="fr" hreflang="fr" href="#fr">Français</a><a lang="de" hreflang="de" href="#de">Deutsch</a><a lang="es" hreflang="es" href="#es">Español</a><a lang="it" hreflang="it" href="#it">Italiano</a><a lang="ru" hreflang="ru" href="#ru" aria-current="true">Русский</a><a lang="en" hreflang="en" href="#en">English</a></div></nav>
+<header><div class="brand">CROWN STRIDE</div><h1>Помощь по игре</h1><p>Выберите лошадь на iPhone или iPad и соревнуйтесь с пятью виртуальными соперниками, побейте свой рекорд или пройдите все три этапа турнира.</p></header>
+<section><div class="topic"><h2><span class="n" aria-hidden="true">01</span>Старт и рывок</h2><p>Лошадь стартует автоматически. Когда кольцо слева станет золотым, нажмите «Ритм». Для ускорения удерживайте «Рывок» справа. Отпустите кнопку для отдыха. Если силы иссякли, дождитесь восстановления до 28 %.</p></div>
+<div class="topic"><h2><span class="n" aria-hidden="true">02</span>Конюшня</h2><p>Тратьте заработанные в гонках монеты на тренировки. Выберите лошадь в разделе «Конюшня». Три коллекционные лошади продаются по отдельности. Набор «Регалии» включает три комплекта формы, которые меняют только внешний вид.</p></div>
+<div class="topic"><h2><span class="n" aria-hidden="true">03</span>Восстановление покупок</h2><p>Платные лошади и набор формы — разовые нерасходуемые покупки. Подключитесь к интернету и войдите в App Store с тем же Аккаунтом Apple, который использовали при покупке. В разделе «Конюшня» нажмите «Вернуть покупки» и выберите открывшийся предмет. Если покупка ожидает одобрения, дождитесь подтверждения Apple.</p></div>
+<div class="topic"><h2><span class="n" aria-hidden="true">04</span>Сохранение прогресса</h2><p>Прогресс и рекорды хранятся на этом устройстве. Восстановление покупок не возвращает монеты, тренировки и результаты. При удалении приложения можно потерять сохранение.</p></div></section>
+<aside><div><h2>Связаться с поддержкой</h2><p>Укажите модель устройства, версии игры и iOS или iPadOS и опишите проблему. Не отправляйте пароли, платёжные реквизиты и другие конфиденциальные сведения.</p></div>
+<a class="mail" href="mailto:support_tidyshot@yeah.net?subject=Crown%20Stride%20%C2%B7%20%D0%9F%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%20%D0%BF%D0%BE%20%D0%B8%D0%B3%D1%80%D0%B5">support_tidyshot@yeah.net</a></aside>
+<footer><span>Обновлено 29 декабря 2026 г.</span><a href="privacy.html#ru">Политика конфиденциальности <span aria-hidden="true">↗</span></a></footer>
+</article>
+<article lang="en" id="en">
+<nav><a class="logo" href="index.html#en"><img src="icon.png" alt="" width="44" height="44">Crown Stride</a>
+<div role="group" aria-label="Language" class="langs"><a lang="zh-Hans" hreflang="zh-Hans" href="#zh-Hans">简体中文</a><a lang="zh-Hant" hreflang="zh-Hant" href="#zh-Hant">繁體中文</a><a lang="fr" hreflang="fr" href="#fr">Français</a><a lang="de" hreflang="de" href="#de">Deutsch</a><a lang="es" hreflang="es" href="#es">Español</a><a lang="it" hreflang="it" href="#it">Italiano</a><a lang="ru" hreflang="ru" href="#ru">Русский</a><a lang="en" hreflang="en" href="#en" aria-current="true">English</a></div></nav>
+<header><div class="brand">CROWN STRIDE</div><h1>Game support</h1><p>Pick a horse and race five computer riders, chase your best time or enter the three-stage tour on iPhone and iPad.</p></header>
+<section><div class="topic"><h2><span class="n" aria-hidden="true">01</span>Racing tips</h2><p>Your horse starts automatically. Tap the left control once as the ring turns gold. Hold the right control to sprint and release it to recover stamina. If stamina runs out, let it return to 28% before sprinting again.</p></div>
+<div class="topic"><h2><span class="n" aria-hidden="true">02</span>Your stable</h2><p>Train with coins earned in races. In the stable, select a horse to enter the next race. Three collector horses are available separately, and the optional set of three racing silks changes appearance only.</p></div>
+<div class="topic"><h2><span class="n" aria-hidden="true">03</span>Restore purchases</h2><p>Paid horses and the silks set are non-consumable, one-time purchases. Connect to the internet, sign in to the App Store with the Apple Account used to buy them, then choose Restore Purchases in the stable. Select the item to use it. If approval is pending, wait for Apple to confirm before trying again.</p></div>
+<div class="topic"><h2><span class="n" aria-hidden="true">04</span>Saving your progress</h2><p>The game saves progress and best times on this device. Restoring purchases does not bring back your coins, training or race results. Deleting the app may erase your save.</p></div></section>
+<aside><div><h2>Contact support</h2><p>Tell us your device model, iOS or iPadOS version, game version and what happened. Leave out passwords, payment details and other sensitive information.</p></div>
+<a class="mail" href="mailto:support_tidyshot@yeah.net?subject=Crown%20Stride%20%C2%B7%20Game%20support">support_tidyshot@yeah.net</a></aside>
+<footer><span>Updated December 29, 2026</span><a href="privacy.html#en">Privacy policy <span aria-hidden="true">↗</span></a></footer>
+</article>
+</main>
+<script>(() => {
+  const articles = Array.from(document.querySelectorAll("article"));
+  function preferred() {
+    const explicit = location.hash.slice(1);
+    if (articles.some(item => item.id === explicit)) return explicit;
+    for (const raw of navigator.languages || [navigator.language]) {
+      const lang = raw.toLowerCase();
+      const base = lang.split("-")[0];
+      if (base === "zh") {
+        if (lang.includes("hans")) return "zh-Hans";
+        return /-(hant|tw|hk|mo)(-|$)/.test(lang) ? "zh-Hant" : "zh-Hans";
+      }
+      if (articles.some(item => item.id === base)) return base;
+    }
+    return "en";
+  }
+  function present() {
+    const key = preferred();
+    const item = document.getElementById(key);
+    document.documentElement.lang = key;
+    document.title = item.querySelector("h1").textContent + " | " + item.querySelector(".logo").textContent.trim();
+    document.querySelector('meta[name="description"]').content = item.querySelector("header p").textContent;
+    articles.forEach(a => a.hidden = (a !== item));
+    document.documentElement.classList.add("ready");
+  }
+  window.addEventListener("hashchange", () => {
+    present();
+    window.scrollTo(0,0);
+  });
+  present();
+})();</script>
+</body>
+</html>

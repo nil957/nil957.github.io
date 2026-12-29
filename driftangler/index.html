@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b3843">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; script-src 'sha256-26USwJjkR7NKdVHzi9yzvkYoTIzlEMxDBOV5htfzFuY='; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Game support • Drift Angler</title>
+<meta name="description" content="Explore rivers, lakes and open water. Find 45 species and try 37 pieces of tackle along the way.">
+<link rel="icon" type="image/png" href="icon.png">
+<style>
+:root {background:#faf7ee;color:#0b3843;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+body,h1,h2,p{margin:0}
+main{max-width:74rem;padding:.8rem max(1.1rem,env(safe-area-inset-right)) max(1.25rem,env(safe-area-inset-bottom)) max(1.1rem,env(safe-area-inset-left));margin:auto}
+article{display:none;scroll-margin-top:8rem}
+article:target,article#en{display:block}
+article:target~article#en{display:none}
+.ready article:not([hidden]){display:block}
+.ready article[hidden]{display:none!important}
+a{color:#086263;text-decoration-thickness:.07em;text-underline-offset:.22em}
+a:focus-visible{outline:3px solid #dd6d21;outline-offset:4px}
+a:hover{text-decoration:underline}
+nav,header,aside,footer{display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
+nav{gap:.15rem .35rem;justify-content:center;flex-wrap:wrap;padding:.5rem 0 1.15rem}
+nav a{font-weight:560;font-size:.9rem;padding:.77rem .8rem;text-decoration:none;color:#30525a;border-radius:2rem}
+nav a[aria-current]{background:#0b3843;color:white}
+header{background:linear-gradient(110deg,#092f3a,#105164 66%,#168179);color:#fff8e8;border-radius:1.5rem;padding:clamp(1.2rem,4.3vw,3.9rem);border-bottom:.33rem solid #f9ae51}
+header img{width:clamp(8rem,25%,15rem);height:auto;transform:rotate(3deg);border-radius:23%;box-shadow:0 .65rem 2.2rem #00253488}
+.hero{min-width:0;overflow-wrap:anywhere}
+.brand,.answer h2 span{font-family:Georgia,serif;letter-spacing:.09em;font-weight:700}
+.brand{color:#ffce79;text-transform:uppercase;text-decoration:none;display:inline-flex;align-items:center;gap:.7rem}
+.brand::before{content:"";width:2rem;height:1px;background:currentColor}
+h1{font:700 clamp(2rem,5vw,4.4rem)/1.08 Georgia,"Times New Roman",serif;letter-spacing:-.026em;margin:.91rem 0 1.15rem;text-wrap:balance}
+:lang(zh) h1,:lang(ja) h1,:lang(ko) h1{line-height:1.25;letter-spacing:.025em;font-family:"Songti SC","Hiragino Mincho ProN",serif}
+:lang(ko){word-break:keep-all}
+p{line-height:1.7;color:#38565b;font-size:1.025rem;overflow-wrap:anywhere}
+header p{max-width:37rem;color:#edfbf7;font-size:1.1rem}
+section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem clamp(1.65rem,4vw,3.4rem);padding:2.25rem .3rem}
+h2{font-size:1.31rem;line-height:1.35;margin-bottom:.61rem;text-wrap:balance;overflow-wrap:anywhere}
+.answer:nth-child(n+3){border-top:1px solid #d5dfd5;padding-top:1.49rem}
+.answer h2{display:flex;align-items:baseline;gap:.73rem}
+.answer h2 span{font-size:1rem;color:#a1551a;font-style:italic}
+aside{padding:clamp(1.25rem,3vw,2rem);background:#e3eee8;border-radius:1.16rem}
+aside p{max-width:40rem}
+.contact{background:#0b3843;color:white;padding:1rem 1.26rem;font-weight:600;border-radius:.8rem;text-decoration:none;overflow-wrap:anywhere;max-width:100%;flex:none}
+footer{flex-wrap:wrap;gap:.8rem;padding:1.8rem .3rem 1rem;color:#445f61;font-size:.93rem}
+footer a{font-weight:650;padding:.55rem 0}
+@media(max-width:48rem){
+  nav{gap:.04rem .12rem;padding:.34rem 0 .89rem}
+  nav a{padding:.65rem .52rem;font-size:.85rem}
+  aside{flex-direction:column;align-items:flex-start;gap:1.08rem}
+  section{display:block;padding:1.8rem .19rem}
+  .answer:nth-child(n+2){border-top:1px solid #d5dfd5;padding-top:1.35rem;margin-top:1.35rem}
+}
+@media(max-width:35rem){
+  main{padding-top:0}
+  header{flex-direction:column-reverse;align-items:flex-start;gap:1.1rem}
+  header img{width:5.1rem;transform:none}
+  header p{font-size:1rem}
+  h1{font-size:clamp(1.85rem,8.9vw,2.8rem);margin:.64rem 0 .86rem}
+  h2{font-size:1.16rem}
+  .contact{padding:.86rem .72rem;font-size:.91rem}
+  footer{flex-direction:column-reverse;align-items:flex-start;gap:.4rem}
+}
+</style>
+</head>
+<body>
+<main>
+<article lang="zh-Hans" id="zh-Hans">
+<nav aria-label="语言"><a href="#en" hreflang="en" lang="en">English</a><a href="#zh-Hans" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">简体中文</a><a href="#zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="#fr" hreflang="fr" lang="fr">Français</a><a href="#de" hreflang="de" lang="de">Deutsch</a><a href="#es" hreflang="es" lang="es">Español</a><a href="#it" hreflang="it" lang="it">Italiano</a><a href="#ja" hreflang="ja" lang="ja">日本語</a><a href="#ko" hreflang="ko" lang="ko">한국어</a></nav>
+<header>
+<div class="hero">
+<a href="index.html#zh-Hans" class="brand">逐浪钓途</a>
+<h1>游戏支持</h1>
+<p>从河谷、湖畔一路钓到远海，寻找 45 种鱼，试试 37 件钓具的不同搭配。</p>
+</div>
+<img src="icon.png" width="360" height="360" alt="">
+</header>
+<section><div class="answer"><h2><span aria-hidden="true">01</span>第一竿怎么钓？</h2><p>在岸边试试台钓。抛竿后等钓饵沉稳，看到咬钩提示时，在倒计时结束前提竿。</p></div>
+<div class="answer"><h2><span aria-hidden="true">02</span>迟迟没鱼咬钩怎么办？</h2><p>玩路亚时，短促抽动拟饵，停一下再收。海钓时，按住让钓饵下沉。也可以在清晨或黄昏换片水域试试。</p></div>
+<div class="answer"><h2><span aria-hidden="true">03</span>为什么会跑鱼？</h2><p>间歇收线，让张力保持在仪表中段。鱼发力时先松手，趁鱼线还没松垮再继续收线。</p></div>
+<div class="answer"><h2><span aria-hidden="true">04</span>能离线玩吗？</h2><p>休闲垂钓和限时竞赛都能离线玩。游戏无广告，也没有 App 内购买。删除 App 可能会清除本机进度。</p></div></section>
+<aside>
+<div><h2>反馈问题</h2>
+<p>请说明设备型号、系统版本、游戏版本以及问题发生前的操作。请勿发送密码或付款信息。</p></div>
+<a class="contact" href="mailto:support_tidyshot@yeah.net?subject=Drift%20Angler%20%E2%80%A2%20%E6%B8%B8%E6%88%8F%E6%94%AF%E6%8C%81">support_tidyshot@yeah.net</a>
+</aside>
+<footer><span>更新于 2026 年 12 月 29 日</span><a href="privacy.html#zh-Hans">隐私政策 <span aria-hidden="true">↗</span></a></footer>
+</article>
+<article lang="zh-Hant" id="zh-Hant">
+<nav aria-label="語言"><a href="#en" hreflang="en" lang="en">English</a><a href="#zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="#zh-Hant" hreflang="zh-Hant" lang="zh-Hant" aria-current="page">繁體中文</a><a href="#fr" hreflang="fr" lang="fr">Français</a><a href="#de" hreflang="de" lang="de">Deutsch</a><a href="#es" hreflang="es" lang="es">Español</a><a href="#it" hreflang="it" lang="it">Italiano</a><a href="#ja" hreflang="ja" lang="ja">日本語</a><a href="#ko" hreflang="ko" lang="ko">한국어</a></nav>
+<header>
+<div class="hero">
+<a href="index.html#zh-Hant" class="brand">逐浪釣途</a>
+<h1>遊戲支援</h1>
+<p>從河谷、湖畔一路釣到外海，尋找 45 種魚，試試 37 件釣具的不同搭配。</p>
+</div>
+<img src="icon.png" width="360" height="360" alt="">
+</header>
+<section><div class="answer"><h2><span aria-hidden="true">01</span>第一竿怎麼釣？</h2><p>在岸邊試試台釣。拋竿後等釣餌沉穩，看到咬鉤提示時，在倒數結束前揚竿。</p></div>
+<div class="answer"><h2><span aria-hidden="true">02</span>遲遲沒魚咬鉤怎麼辦？</h2><p>玩路亞時，輕抽擬餌，停一下再收。海釣時，按住讓釣餌下沉。也可以在清晨或黃昏換個水域試試。</p></div>
+<div class="answer"><h2><span aria-hidden="true">03</span>為什麼魚會脫鉤？</h2><p>間歇收線，讓張力維持在儀表中段。魚發力時先鬆手，趁釣線還沒鬆弛再繼續收線。</p></div>
+<div class="answer"><h2><span aria-hidden="true">04</span>能離線玩嗎？</h2><p>休閒垂釣和限時競賽都能離線玩。遊戲沒有廣告，也沒有 App 內購買項目。刪除 App 可能會清除裝置上的進度。</p></div></section>
+<aside>
+<div><h2>回報問題</h2>
+<p>請提供裝置型號、系統版本、遊戲版本，以及問題發生前的操作。請勿傳送密碼或付款資訊。</p></div>
+<a class="contact" href="mailto:support_tidyshot@yeah.net?subject=Drift%20Angler%20%E2%80%A2%20%E9%81%8A%E6%88%B2%E6%94%AF%E6%8F%B4">support_tidyshot@yeah.net</a>
+</aside>
+<footer><span>更新於 2026 年 12 月 29 日</span><a href="privacy.html#zh-Hant">隱私權政策 <span aria-hidden="true">↗</span></a></footer>
+</article>
+<article lang="fr" id="fr">
+<nav aria-label="Langue"><a href="#en" hreflang="en" lang="en">English</a><a href="#zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="#zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="#fr" hreflang="fr" lang="fr" aria-current="page">Français</a><a href="#de" hreflang="de" lang="de">Deutsch</a><a href="#es" hreflang="es" lang="es">Español</a><a href="#it" hreflang="it" lang="it">Italiano</a><a href="#ja" hreflang="ja" lang="ja">日本語</a><a href="#ko" hreflang="ko" lang="ko">한국어</a></nav>
+<header>
+<div class="hero">
+<a href="index.html#fr" class="brand">Drift Angler</a>
+<h1>Aide au jeu</h1>
+<p>Des lacs aux rivières, jusqu’en haute mer, découvrez 45 espèces et essayez 37 articles de pêche.</p>
+</div>
+<img src="icon.png" width="360" height="360" alt="">
+</header>
+<section><div class="answer"><h2><span aria-hidden="true">01</span>Par où commencer ?</h2><p>Essayez la pêche au flotteur depuis la rive. Après le lancer, laissez l’appât se stabiliser. À la touche, ferrez avant la fin du compte à rebours.</p></div>
+<div class="answer"><h2><span aria-hidden="true">02</span>Comment attirer les poissons ?</h2><p>Au leurre, alternez petites tirées et pauses. Au large, maintenez la pression pour faire descendre l’appât. Essayez un autre endroit à l’aube ou au crépuscule.</p></div>
+<div class="answer"><h2><span aria-hidden="true">03</span>Pourquoi le poisson s’échappe-t-il ?</h2><p>Moulinez par petites touches pour garder la tension au milieu de la jauge. Relâchez quand le poisson tire fort, puis reprenez avant que la ligne ne se détende.</p></div>
+<div class="answer"><h2><span aria-hidden="true">04</span>Puis-je jouer hors ligne ?</h2><p>Les sorties libres et les concours chronométrés fonctionnent hors ligne, sans publicité ni achats intégrés. Supprimer l’app peut effacer votre progression locale.</p></div></section>
+<aside>
+<div><h2>Signaler un problème</h2>
+<p>Précisez le modèle de votre appareil, les versions du système et du jeu, puis les étapes précédant le problème. Ne communiquez ni mot de passe ni données de paiement.</p></div>
+<a class="contact" href="mailto:support_tidyshot@yeah.net?subject=Drift%20Angler%20%E2%80%A2%20Aide%20au%20jeu">support_tidyshot@yeah.net</a>
+</aside>
+<footer><span>Mise à jour le 29 décembre 2026</span><a href="privacy.html#fr">Politique de confidentialité <span aria-hidden="true">↗</span></a></footer>
+</article>
+<article lang="de" id="de">
+<nav aria-label="Sprache"><a href="#en" hreflang="en" lang="en">English</a><a href="#zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="#zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="#fr" hreflang="fr" lang="fr">Français</a><a href="#de" hreflang="de" lang="de" aria-current="page">Deutsch</a><a href="#es" hreflang="es" lang="es">Español</a><a href="#it" hreflang="it" lang="it">Italiano</a><a href="#ja" hreflang="ja" lang="ja">日本語</a><a href="#ko" hreflang="ko" lang="ko">한국어</a></nav>
+<header>
+<div class="hero">
+<a href="index.html#de" class="brand">Drift Angler</a>
+<h1>Hilfe zum Spiel</h1>
+<p>Vom Fluss über den See bis aufs offene Meer. Entdecke 45 Fischarten und probiere 37 Ausrüstungsteile aus.</p>
+</div>
+<img src="icon.png" width="360" height="360" alt="">
+</header>
+<section><div class="answer"><h2><span aria-hidden="true">01</span>Wie fange ich an?</h2><p>Versuche es am Ufer mit der Pose. Lass den Köder nach dem Auswerfen zur Ruhe kommen. Wenn ein Fisch anbeißt, setze den Anhieb vor Ablauf der Zeit.</p></div>
+<div class="answer"><h2><span aria-hidden="true">02</span>Wie bekomme ich mehr Bisse?</h2><p>Wechsle beim Spinnfischen zwischen kurzen Zügen und Pausen. Auf hoher See hältst du die Taste gedrückt, damit der Köder tiefer sinkt. Probiere in der Dämmerung ein anderes Gewässer aus.</p></div>
+<div class="answer"><h2><span aria-hidden="true">03</span>Warum entkommt der Fisch?</h2><p>Kurble in kurzen Abständen, damit die Spannung in der Mitte der Anzeige bleibt. Lass bei einem kräftigen Zug kurz los und kurble weiter, bevor die Schnur durchhängt.</p></div>
+<div class="answer"><h2><span aria-hidden="true">04</span>Kann ich offline spielen?</h2><p>Freies Angeln und Wettkämpfe auf Zeit laufen offline. Es gibt weder Werbung noch In-App-Käufe. Beim Löschen der App kann der lokale Spielstand verloren gehen.</p></div></section>
+<aside>
+<div><h2>Problem melden</h2>
+<p>Nenne uns dein Gerätemodell, die System- und Spielversion sowie deine letzten Schritte vor dem Fehler. Sende keine Passwörter oder Zahlungsdaten.</p></div>
+<a class="contact" href="mailto:support_tidyshot@yeah.net?subject=Drift%20Angler%20%E2%80%A2%20Hilfe%20zum%20Spiel">support_tidyshot@yeah.net</a>
+</aside>
+<footer><span>Stand 29. Dezember 2026</span><a href="privacy.html#de">Datenschutz <span aria-hidden="true">↗</span></a></footer>
+</article>
+<article lang="es" id="es">
+<nav aria-label="Idioma"><a href="#en" hreflang="en" lang="en">English</a><a href="#zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="#zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="#fr" hreflang="fr" lang="fr">Français</a><a href="#de" hreflang="de" lang="de">Deutsch</a><a href="#es" hreflang="es" lang="es" aria-current="page">Español</a><a href="#it" hreflang="it" lang="it">Italiano</a><a href="#ja" hreflang="ja" lang="ja">日本語</a><a href="#ko" hreflang="ko" lang="ko">한국어</a></nav>
+<header>
+<div class="hero">
+<a href="index.html#es" class="brand">Drift Angler</a>
+<h1>Ayuda del juego</h1>
+<p>Recorre ríos, lagos y mar abierto. Descubre 45 especies y prueba 37 artículos de pesca.</p>
+</div>
+<img src="icon.png" width="360" height="360" alt="">
+</header>
+<section><div class="answer"><h2><span aria-hidden="true">01</span>¿Por dónde empiezo?</h2><p>Prueba a pescar con flotador desde la orilla. Tras el lance, deja que el cebo se asiente. Cuando pique un pez, clava el anzuelo antes de que termine la cuenta atrás.</p></div>
+<div class="answer"><h2><span aria-hidden="true">02</span>¿Cómo consigo más picadas?</h2><p>Con señuelo, alterna tirones cortos y pausas. En alta mar, mantén pulsado para que el cebo baje más. Prueba en otra zona al amanecer o al atardecer.</p></div>
+<div class="answer"><h2><span aria-hidden="true">03</span>¿Por qué se escapa el pez?</h2><p>Recoge a intervalos cortos para mantener la tensión en el centro del indicador. Suelta cuando el pez tire fuerte y vuelve a recoger antes de que el sedal se afloje.</p></div>
+<div class="answer"><h2><span aria-hidden="true">04</span>¿Puedo jugar sin conexión?</h2><p>Tanto la pesca libre como los torneos contrarreloj funcionan sin conexión, sin anuncios ni compras dentro de la app. Si borras la app, puedes perder tu progreso local.</p></div></section>
+<aside>
+<div><h2>Comunicar un problema</h2>
+<p>Indica el modelo del dispositivo, las versiones del sistema y del juego y qué hiciste justo antes del problema. No incluyas contraseñas ni datos de pago.</p></div>
+<a class="contact" href="mailto:support_tidyshot@yeah.net?subject=Drift%20Angler%20%E2%80%A2%20Ayuda%20del%20juego">support_tidyshot@yeah.net</a>
+</aside>
+<footer><span>Actualizada el 29 de diciembre de 2026</span><a href="privacy.html#es">Política de privacidad <span aria-hidden="true">↗</span></a></footer>
+</article>
+<article lang="it" id="it">
+<nav aria-label="Lingua"><a href="#en" hreflang="en" lang="en">English</a><a href="#zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="#zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="#fr" hreflang="fr" lang="fr">Français</a><a href="#de" hreflang="de" lang="de">Deutsch</a><a href="#es" hreflang="es" lang="es">Español</a><a href="#it" hreflang="it" lang="it" aria-current="page">Italiano</a><a href="#ja" hreflang="ja" lang="ja">日本語</a><a href="#ko" hreflang="ko" lang="ko">한국어</a></nav>
+<header>
+<div class="hero">
+<a href="index.html#it" class="brand">Drift Angler</a>
+<h1>Guida al gioco</h1>
+<p>Esplora fiumi, laghi e mare aperto. Scopri 45 specie e prova 37 articoli da pesca.</p>
+</div>
+<img src="icon.png" width="360" height="360" alt="">
+</header>
+<section><div class="answer"><h2><span aria-hidden="true">01</span>Da dove comincio?</h2><p>Prova la pesca con il galleggiante dalla riva. Dopo il lancio, lascia che l’esca si stabilizzi. Quando il pesce abbocca, ferra prima che finisca il conto alla rovescia.</p></div>
+<div class="answer"><h2><span aria-hidden="true">02</span>Come attiro più pesci?</h2><p>Con le esche artificiali alterna piccoli strappi e pause. Al largo, tieni premuto per far scendere l’esca. Prova a cambiare zona all’alba o al tramonto.</p></div>
+<div class="answer"><h2><span aria-hidden="true">03</span>Perché il pesce scappa?</h2><p>Recupera a brevi intervalli per mantenere la tensione al centro dell’indicatore. Rilascia quando il pesce tira forte e riprendi prima che la lenza si allenti.</p></div>
+<div class="answer"><h2><span aria-hidden="true">04</span>Posso giocare offline?</h2><p>La pesca libera e le gare a tempo funzionano offline, senza pubblicità né acquisti in-app. Eliminando l’app potresti perdere i progressi locali.</p></div></section>
+<aside>
+<div><h2>Segnala un problema</h2>
+<p>Indica il modello del dispositivo, le versioni del sistema e del gioco e cosa hai fatto subito prima del problema. Non inviare password né dati di pagamento.</p></div>
+<a class="contact" href="mailto:support_tidyshot@yeah.net?subject=Drift%20Angler%20%E2%80%A2%20Guida%20al%20gioco">support_tidyshot@yeah.net</a>
+</aside>
+<footer><span>Aggiornata il 29 dicembre 2026</span><a href="privacy.html#it">Informativa sulla privacy <span aria-hidden="true">↗</span></a></footer>
+</article>
+<article lang="ja" id="ja">
+<nav aria-label="言語"><a href="#en" hreflang="en" lang="en">English</a><a href="#zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="#zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="#fr" hreflang="fr" lang="fr">Français</a><a href="#de" hreflang="de" lang="de">Deutsch</a><a href="#es" hreflang="es" lang="es">Español</a><a href="#it" hreflang="it" lang="it">Italiano</a><a href="#ja" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="#ko" hreflang="ko" lang="ko">한국어</a></nav>
+<header>
+<div class="hero">
+<a href="index.html#ja" class="brand">Drift Angler</a>
+<h1>ゲームサポート</h1>
+<p>川や湖から大海原へ。37種類の釣具を組み合わせて、45種の魚を探しましょう。</p>
+</div>
+<img src="icon.png" width="360" height="360" alt="">
+</header>
+<section><div class="answer"><h2><span aria-hidden="true">01</span>最初はどこで釣ればいい？</h2><p>まずは岸辺でウキ釣りを試しましょう。仕掛けを投げたら、エサが落ち着くまで待ちます。アタリが来たら、制限時間内にアワセを入れましょう。</p></div>
+<div class="answer"><h2><span aria-hidden="true">02</span>魚が食いつかないときは？</h2><p>ルアーは小刻みに引いて、間を置くのがコツ。沖釣りでは長押しでエサを深く沈めます。朝夕の薄明かりの中で釣り場を変えてみるのもおすすめです。</p></div>
+<div class="answer"><h2><span aria-hidden="true">03</span>魚が逃げてしまうのはなぜ？</h2><p>糸の張りがゲージの中央付近に収まるよう、少しずつ巻きます。魚が強く引いたらいったん指を離し、糸がたるむ前にまた巻きましょう。</p></div>
+<div class="answer"><h2><span aria-hidden="true">04</span>オフラインでも遊べる？</h2><p>自由な釣りも制限時間付きの大会もオフラインで遊べます。広告やアプリ内課金はありません。アプリを削除すると端末の記録が消える場合があります。</p></div></section>
+<aside>
+<div><h2>不具合の報告</h2>
+<p>端末の機種、OSとゲームのバージョン、問題が発生する直前の操作をお知らせください。パスワードやお支払い情報は送信しないでください。</p></div>
+<a class="contact" href="mailto:support_tidyshot@yeah.net?subject=Drift%20Angler%20%E2%80%A2%20%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88">support_tidyshot@yeah.net</a>
+</aside>
+<footer><span>2026年12月29日更新</span><a href="privacy.html#ja">プライバシーポリシー <span aria-hidden="true">↗</span></a></footer>
+</article>
+<article lang="ko" id="ko">
+<nav aria-label="언어"><a href="#en" hreflang="en" lang="en">English</a><a href="#zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="#zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="#fr" hreflang="fr" lang="fr">Français</a><a href="#de" hreflang="de" lang="de">Deutsch</a><a href="#es" hreflang="es" lang="es">Español</a><a href="#it" hreflang="it" lang="it">Italiano</a><a href="#ja" hreflang="ja" lang="ja">日本語</a><a href="#ko" hreflang="ko" lang="ko" aria-current="page">한국어</a></nav>
+<header>
+<div class="hero">
+<a href="index.html#ko" class="brand">Drift Angler</a>
+<h1>게임 지원</h1>
+<p>강과 호수를 지나 탁 트인 바다까지 탐험하세요. 낚시 장비 37가지를 조합해 물고기 45종을 만나 보세요.</p>
+</div>
+<img src="icon.png" width="360" height="360" alt="">
+</header>
+<section><div class="answer"><h2><span aria-hidden="true">01</span>어디서 시작하면 좋을까요?</h2><p>물가에서 찌낚시부터 해 보세요. 채비를 던진 후 미끼가 자리를 잡을 때까지 기다리세요. 입질이 오면 제한 시간 안에 챔질하세요.</p></div>
+<div class="answer"><h2><span aria-hidden="true">02</span>입질이 없으면 어떻게 하나요?</h2><p>루어는 짧게 당겼다가 잠시 멈추는 동작을 반복하세요. 먼바다에서는 길게 눌러 미끼를 깊이 가라앉히세요. 새벽이나 해 질 무렵에 장소를 바꿔 보는 것도 좋습니다.</p></div>
+<div class="answer"><h2><span aria-hidden="true">03</span>물고기가 왜 도망갈까요?</h2><p>장력 표시가 가운데에 오도록 짧게 나눠 감으세요. 물고기가 강하게 당기면 손을 뗐다가 줄이 느슨해지기 전에 다시 감으세요.</p></div>
+<div class="answer"><h2><span aria-hidden="true">04</span>오프라인으로 플레이할 수 있나요?</h2><p>자유 낚시와 시간제한 대회 모두 오프라인으로 즐길 수 있습니다. 광고와 앱 내 구입이 없습니다. 앱을 삭제하면 기기에 저장된 진행 상황이 사라질 수 있습니다.</p></div></section>
+<aside>
+<div><h2>문제 신고</h2>
+<p>기기 모델, 운영체제 및 게임 버전, 문제 발생 직전에 한 작업을 알려 주세요. 비밀번호나 결제 정보는 보내지 마세요.</p></div>
+<a class="contact" href="mailto:support_tidyshot@yeah.net?subject=Drift%20Angler%20%E2%80%A2%20%EA%B2%8C%EC%9E%84%20%EC%A7%80%EC%9B%90">support_tidyshot@yeah.net</a>
+</aside>
+<footer><span>2026년 12월 29일 업데이트</span><a href="privacy.html#ko">개인정보 처리방침 <span aria-hidden="true">↗</span></a></footer>
+</article>
+<article lang="en" id="en">
+<nav aria-label="Language"><a href="#en" hreflang="en" lang="en" aria-current="page">English</a><a href="#zh-Hans" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="#zh-Hant" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="#fr" hreflang="fr" lang="fr">Français</a><a href="#de" hreflang="de" lang="de">Deutsch</a><a href="#es" hreflang="es" lang="es">Español</a><a href="#it" hreflang="it" lang="it">Italiano</a><a href="#ja" hreflang="ja" lang="ja">日本語</a><a href="#ko" hreflang="ko" lang="ko">한국어</a></nav>
+<header>
+<div class="hero">
+<a href="index.html#en" class="brand">Drift Angler</a>
+<h1>Game support</h1>
+<p>Explore rivers, lakes and open water. Find 45 species and try 37 pieces of tackle along the way.</p>
+</div>
+<img src="icon.png" width="360" height="360" alt="">
+</header>
+<section><div class="answer"><h2><span aria-hidden="true">01</span>Where should I start?</h2><p>Try float fishing by the shore. After casting, let the bait settle. When a fish bites, strike before the timer runs out.</p></div>
+<div class="answer"><h2><span aria-hidden="true">02</span>How do I get more bites?</h2><p>Vary your lure retrieve with short pulls and pauses. Offshore, hold to sink the bait deeper. Try another stretch of water at dawn or dusk.</p></div>
+<div class="answer"><h2><span aria-hidden="true">03</span>Why did the fish get away?</h2><p>Reel in short bursts to keep tension near the middle of the gauge. Ease off when the fish runs, then reel again before the line goes slack.</p></div>
+<div class="answer"><h2><span aria-hidden="true">04</span>Can I play offline?</h2><p>Both casual fishing and timed competitions run on your device. There are no ads or in-app purchases. Deleting the app can erase your local progress.</p></div></section>
+<aside>
+<div><h2>Report a problem</h2>
+<p>Tell us your device model, system and game versions, and what happened just before the problem. Please leave out passwords and payment information.</p></div>
+<a class="contact" href="mailto:support_tidyshot@yeah.net?subject=Drift%20Angler%20%E2%80%A2%20Game%20support">support_tidyshot@yeah.net</a>
+</aside>
+<footer><span>Updated December 29, 2026</span><a href="privacy.html#en">Privacy policy <span aria-hidden="true">↗</span></a></footer>
+</article>
+</main>
+<script>(()=>{
+  const langs=Array.from(document.querySelectorAll('article'),a=>a.lang)
+  function pick(l){
+    if(!l)return
+    if(/^zh(-|$)/i.test(l))return /-(tw|hk|mo|hant)(-|$)/i.test(l)?'zh-Hant':'zh-Hans'
+    return langs.find(x=>x===l.split('-')[0].toLowerCase())
+  }
+  function show(){
+    const lang=pick(location.hash.slice(1))||(navigator.languages||[navigator.language]).map(pick).find(Boolean)||'en'
+    const page=document.getElementById(lang)
+    for(const item of document.querySelectorAll('article'))item.hidden=item!==page
+    document.documentElement.className='ready'
+    document.documentElement.lang=lang
+    document.title=page.querySelector('h1').textContent+' • '+page.querySelector('.brand').textContent
+  }
+  addEventListener('hashchange',show)
+  show()
+})()</script>
+</body>
+</html>
+
